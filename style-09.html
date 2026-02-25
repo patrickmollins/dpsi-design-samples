@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style 09 — Design Sample</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{font-family:'Inter',sans-serif}</style>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#032f49',blue:'#1d6aae',orange:'#ed7322',lime:'#84cc16',pink:'#ec4899'}}}}</script>
+</head>
+<body class="bg-amber-50/30 text-gray-800">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full bg-white/80 backdrop-blur z-50 border-b border-gray-100">
+<div class="max-w-5xl mx-auto px-6 flex items-center justify-between h-14">
+<span class="w-8 h-8 flex-shrink-0"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="24" height="24" rx="6" fill="#032f49"/>
+      <path d="M16 8c-2 0-3.5 1-4 2.5-.3.8-.3 1.8.2 2.7.5.8 1 1.3 1.3 1.6V17h5v-2.2c.3-.3.8-.8 1.3-1.6.5-.9.5-1.9.2-2.7C19.5 9 18 8 16 8z" fill="#ed7322"/>
+      <path d="M13.5 18.5h5" stroke="#ed7322" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+      <path d="M16 21v5M13 24l3 3 3-3" stroke="#1d6aae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg></span><span class="text-white font-bold text-lg tracking-tight" style="color:inherit">Lorem ipsum</span>
+<div class="flex items-center gap-3">
+<a class="text-sm text-gray-500 hidden sm:block">Lorem ipsum</a>
+<a class="bg-orange text-white text-sm px-5 py-2 rounded-full font-bold hover:bg-navy transition">Lorem ipsum</a>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="pt-28 pb-20 px-6">
+<div class="max-w-3xl mx-auto text-center">
+<div class="inline-block bg-orange/10 text-orange text-sm px-4 py-1 rounded-full font-semibold mb-6">Lorem ipsum dolor sit amet</div>
+<h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">Lorem ipsum dolor sit amet<br>its bearing is wearing out.<br><span class="text-orange">Lorem ipsum</span> 🧠</h1>
+<p class="text-lg text-gray-500 mb-10 max-w-lg mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+<div class="flex justify-center gap-3 flex-wrap">
+<a class="bg-orange text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-navy transition shadow-lg shadow-orange/25">Lorem ipsum</a>
+<a class="bg-white border-2 border-gray-200 px-8 py-3 rounded-full font-bold text-lg hover:border-navy transition">Lorem ipsum</a>
+</div>
+<p class="text-xs text-gray-400 mt-4">Lorem ipsum dolor sit amet</p>
+</div>
+</section>
+
+<!-- Social proof -->
+<section class="py-6 px-6">
+<div class="max-w-3xl mx-auto flex flex-wrap justify-center gap-6 items-center">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-blue text-white text-xs flex items-center justify-center font-bold">PM</div>
+<div class="w-8 h-8 rounded-full bg-orange text-white text-xs flex items-center justify-center font-bold">MJ</div>
+<div class="w-8 h-8 rounded-full bg-navy text-white text-xs flex items-center justify-center font-bold">AK</div>
+<div class="w-8 h-8 rounded-full bg-lime text-white text-xs flex items-center justify-center font-bold">+</div>
+</div>
+<p class="text-sm text-gray-500">Lorem ipsum dolor sit amet<span class="font-bold text-navy">Lorem ipsum</span> worldwide</p>
+</div>
+</section>
+
+<!-- Problem -->
+<section class="py-16 px-6">
+<div class="max-w-3xl mx-auto">
+<h2 class="text-3xl font-extrabold text-center mb-4">Lorem ipsum dolor sit amet</h2>
+<p class="text-center text-gray-500 mb-10">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+<div class="grid md:grid-cols-2 gap-4">
+<div class="bg-red-50 border-2 border-red-100 rounded-2xl p-6">
+<p class="text-2xl mb-2">😱</p>
+<h3 class="font-bold text-red-700 mb-1">Lorem ipsum</h3>
+<p class="text-sm text-red-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+<div class="bg-amber-50 border-2 border-amber-100 rounded-2xl p-6">
+<p class="text-2xl mb-2">🤷</p>
+<h3 class="font-bold text-amber-700 mb-1">Lorem ipsum</h3>
+<p class="text-sm text-amber-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+</div>
+<div class="bg-green-50 border-2 border-green-200 rounded-2xl p-6 mt-4 text-center">
+<p class="text-2xl mb-2">🧠⚡</p>
+<h3 class="font-bold text-green-700 mb-1">Lorem ipsum dolor sit amet</h3>
+<p class="text-sm text-green-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+</div>
+</section>
+
+<!-- How it works -->
+<section class="py-16 px-6 bg-white rounded-3xl max-w-4xl mx-auto my-8 border">
+<h2 class="text-3xl font-extrabold text-center mb-12">Lorem ipsum dolor sit amet</h2>
+<div class="grid md:grid-cols-3 gap-8 px-6">
+<div class="text-center">
+<div class="w-16 h-16 rounded-2xl bg-orange/10 flex items-center justify-center mx-auto mb-4 text-3xl">📄</div>
+<h3 class="font-bold mb-1">Lorem ipsum dolor sit amet</h3>
+<p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 rounded-2xl bg-blue/10 flex items-center justify-center mx-auto mb-4 text-3xl">💬</div>
+<h3 class="font-bold mb-1">Lorem ipsum dolor sit amet</h3>
+<p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 rounded-2xl bg-green-100 flex items-center justify-center mx-auto mb-4 text-3xl">🤖</div>
+<h3 class="font-bold mb-1">Lorem ipsum</h3>
+<p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+</div>
+</section>
+
+<!-- Features -->
+<section class="py-16 px-6">
+<div class="max-w-3xl mx-auto">
+<h2 class="text-3xl font-extrabold text-center mb-10">Lorem ipsum dolor sit amet</h2>
+<div class="space-y-4">
+<div class="bg-white rounded-2xl p-6 border flex items-start gap-4"><span class="text-2xl">📚</span><div><h3 class="font-bold">Lorem ipsum dolor sit amet</h3><p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p></div></div>
+<div class="bg-white rounded-2xl p-6 border flex items-start gap-4"><span class="text-2xl">📈</span><div><h3 class="font-bold">Lorem ipsum dolor sit amet</h3><p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div></div>
+<div class="bg-white rounded-2xl p-6 border flex items-start gap-4"><span class="text-2xl">🔗</span><div><h3 class="font-bold">Lorem ipsum dolor sit amet</h3><p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div></div>
+<div class="bg-white rounded-2xl p-6 border flex items-start gap-4"><span class="text-2xl">🔌</span><div><h3 class="font-bold">Lorem ipsum dolor sit amet</h3><p class="text-sm text-gray-500">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 px-6">
+<div class="max-w-2xl mx-auto bg-navy rounded-3xl p-10 md:p-14 text-center text-white">
+<h2 class="text-3xl font-extrabold mb-4">Lorem ipsum dolor sit amet</h2>
+<p class="text-gray-300 mb-8">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+<a class="bg-orange text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-navy transition">Lorem ipsum</a>
+<p class="text-xs text-gray-400 mt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 px-6 text-center text-sm text-gray-400">
+<p>Lorem ipsum dolor sit amet</p>
+
+</footer>
+</body>
+</html>

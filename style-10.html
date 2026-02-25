@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style 10 — Design Sample</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>body{font-family:'Inter',sans-serif}html{scroll-behavior:smooth}</style>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#032f49',blue:'#1d6aae',orange:'#ed7322',problem:'#1a0a0a',solution:'#0a1a0f'}}}}</script>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full z-50 bg-navy">
+<div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-14">
+<span class="w-8 h-8 flex-shrink-0"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="16" cy="16" r="14" fill="#032f49"/>
+      <path d="M6 18h4l2-4 2.5 8 2-6 1.5 3h4" stroke="#ed7322" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 14V6h-6l3 3-5 5 2 2 5-5 3 3z" fill="#1d6aae"/>
+    </svg></span><span class="text-white font-bold text-lg tracking-tight" style="color:inherit">Lorem ipsum</span>
+<a class="bg-orange text-white text-sm px-5 py-2 rounded-lg font-bold hover:bg-white hover:text-navy transition">Lorem ipsum dolor sit amet</a>
+</div>
+</nav>
+
+<!-- Hero: Split -->
+<section class="pt-14 min-h-screen grid md:grid-cols-2">
+<div class="bg-gradient-to-br from-red-950 to-red-900 text-white flex items-center justify-center p-10 md:p-16">
+<div class="max-w-md">
+<p class="text-red-400 uppercase text-xs font-bold tracking-[0.3em] mb-4">Lorem ipsum dolor sit amet</p>
+<h2 class="text-4xl md:text-5xl font-black leading-tight mb-6">Lorem ipsum dolor sit amet</h2>
+<p class="text-red-300/70 text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+<div class="mt-8 space-y-3 text-red-300/60 text-sm">
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-green-950 to-green-900 text-white flex items-center justify-center p-10 md:p-16">
+<div class="max-w-md">
+<p class="text-green-400 uppercase text-xs font-bold tracking-[0.3em] mb-4">Lorem ipsum</p>
+<h2 class="text-4xl md:text-5xl font-black leading-tight mb-6">Lorem ipsum dolor sit amet<span class="text-orange">Lorem ipsum</span>"</h2>
+<p class="text-green-300/70 text-lg">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+<div class="mt-8 space-y-3 text-green-300/60 text-sm">
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Comparison: Alert Quality -->
+<section class="grid md:grid-cols-2 min-h-[50vh]">
+<div class="bg-red-950 text-white flex items-center justify-center p-10 md:p-16">
+<div class="text-center">
+<p class="text-4xl md:text-5xl font-black text-red-500 leading-tight">Lorem ipsum<br>high on<br>Pump #7"</p>
+<p class="text-red-400/60 mt-4 text-sm">Lorem ipsum dolor sit amet</p>
+</div>
+</div>
+<div class="bg-green-950 text-white flex items-center justify-center p-10 md:p-16">
+<div class="text-center max-w-sm">
+<p class="text-lg md:text-xl font-medium text-green-300 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.<span class="text-orange font-bold">Lorem ipsum dolor sit amet</span>"</p>
+<p class="text-green-400/60 mt-4 text-sm">Lorem ipsum dolor sit amet</p>
+</div>
+</div>
+</section>
+
+<!-- How: split shifts to mostly solution -->
+<section class="grid md:grid-cols-5">
+<div class="md:col-span-1 bg-red-950 p-10 flex items-center justify-center">
+<p class="text-red-500/30 font-black text-4xl md:text-6xl md:[writing-mode:vertical-lr] md:rotate-180">OLD</p>
+</div>
+<div class="md:col-span-4 bg-navy text-white p-10 md:p-16">
+<h2 class="text-3xl md:text-4xl font-black mb-10">How <span class="text-orange">Lorem ipsum</span> works</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="border border-white/10 rounded-xl p-6">
+<div class="w-10 h-10 rounded-lg bg-orange flex items-center justify-center font-bold text-white mb-4">1</div>
+<h3 class="font-bold text-lg mb-2">Lorem ipsum</h3>
+<p class="text-gray-400 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+</div>
+<div class="border border-white/10 rounded-xl p-6">
+<div class="w-10 h-10 rounded-lg bg-orange flex items-center justify-center font-bold text-white mb-4">2</div>
+<h3 class="font-bold text-lg mb-2">Lorem ipsum</h3>
+<p class="text-gray-400 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+</div>
+<div class="border border-white/10 rounded-xl p-6">
+<div class="w-10 h-10 rounded-lg bg-orange flex items-center justify-center font-bold text-white mb-4">3</div>
+<h3 class="font-bold text-lg mb-2">Lorem ipsum</h3>
+<p class="text-gray-400 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Side-by-side: Day in the life -->
+<section class="grid md:grid-cols-2">
+<div class="bg-red-950 text-white p-10 md:p-14">
+<h3 class="text-xl font-bold text-red-400 mb-6">Lorem ipsum</h3>
+<div class="space-y-4 text-sm text-red-300/70">
+<div class="border-l-2 border-red-800 pl-4"><p class="font-semibold text-red-400">6:00 AM</p><p>Lorem ipsum dolor sit amet</p></div>
+<div class="border-l-2 border-red-800 pl-4"><p class="font-semibold text-red-400">7:30 AM</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div class="border-l-2 border-red-800 pl-4"><p class="font-semibold text-red-400">9:00 AM</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div class="border-l-2 border-red-800 pl-4"><p class="font-semibold text-red-400">Lorem ipsum</p><p class="text-red-400 font-bold text-lg">Lorem ipsum dolor sit amet</p></div>
+</div>
+</div>
+<div class="bg-green-950 text-white p-10 md:p-14">
+<h3 class="text-xl font-bold text-green-400 mb-6">Lorem ipsum</h3>
+<div class="space-y-4 text-sm text-green-300/70">
+<div class="border-l-2 border-green-800 pl-4"><p class="font-semibold text-green-400">Lorem ipsum</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div class="border-l-2 border-green-800 pl-4"><p class="font-semibold text-green-400">Lorem ipsum</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div class="border-l-2 border-green-800 pl-4"><p class="font-semibold text-green-400">Lorem ipsum</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div class="border-l-2 border-green-800 pl-4"><p class="font-semibold text-green-400">Lorem ipsum</p><p class="text-green-400 font-bold text-lg">Lorem ipsum dolor sit amet</p></div>
+</div>
+</div>
+</section>
+
+<!-- Full-width CTA: Solution wins -->
+<section class="bg-gradient-to-r from-navy to-green-900 text-white py-24 px-6 text-center">
+<h2 class="text-4xl md:text-6xl font-black mb-6">Lorem ipsum<br><span class="text-orange">Lorem ipsum</span></h2>
+<p class="text-gray-300 text-lg mb-10 max-w-md mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+<div class="flex justify-center gap-4 flex-wrap">
+<a class="bg-orange text-white px-10 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-navy transition">Lorem ipsum</a>
+<a class="border border-white/30 px-10 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition">Lorem ipsum</a>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-navy text-gray-400 py-8 px-6">
+<div class="max-w-7xl mx-auto flex flex-wrap justify-between text-sm">
+<p>Lorem ipsum dolor sit amet</p>
+<p class="text-xs">Lorem ipsum dolor sit amet</p>
+</div>
+</footer>
+</body>
+</html>

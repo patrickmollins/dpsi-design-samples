@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style 02 — Design Sample</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Inter',sans-serif}html{scroll-behavior:smooth}</style>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#032f49',orange:'#ed7322'}}}}</script>
+</head>
+<body class="bg-white text-navy">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full bg-white/90 backdrop-blur z-50">
+<div class="max-w-4xl mx-auto px-6 flex items-center justify-between h-14">
+<span class="w-8 h-8 flex-shrink-0"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 8C8 8 3 16 3 16s5 8 13 8 13-8 13-8-5-8-13-8z" fill="#032f49"/>
+      <circle cx="16" cy="16" r="5" fill="#1d6aae"/>
+      <circle cx="16" cy="16" r="2.5" fill="#ed7322"/>
+      <path d="M6 6l2 2M26 6l-2 2M6 26l2-2M26 26l-2-2" stroke="#1d6aae" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+    </svg></span><span class="text-white font-bold text-lg tracking-tight" style="color:inherit">Lorem ipsum</span>
+<a class="text-sm border border-navy px-4 py-1.5 rounded-full hover:bg-navy hover:text-white transition">Lorem ipsum</a>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="pt-40 pb-32 px-6">
+<div class="max-w-4xl mx-auto">
+<h1 class="text-5xl md:text-7xl font-light tracking-tight leading-none mb-6">Lorem ipsum<br>We translate.</h1>
+<p class="text-gray-400 text-lg max-w-md">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+</div>
+</section>
+
+<div class="max-w-4xl mx-auto border-t border-gray-200"></div>
+
+<!-- Problem -->
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-12">
+<div class="md:col-span-1"><p class="text-xs uppercase tracking-widest text-gray-400">Lorem ipsum</p></div>
+<div class="md:col-span-2">
+<p class="text-2xl font-light leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.<span class="text-orange font-medium">Lorem ipsum</span>Lorem ipsum</p>
+</div>
+</div>
+</section>
+
+<div class="max-w-4xl mx-auto border-t border-gray-100"></div>
+
+<!-- Solution -->
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-12">
+<div class="md:col-span-1"><p class="text-xs uppercase tracking-widest text-gray-400">Lorem ipsum</p></div>
+<div class="md:col-span-2 space-y-8">
+<div><p class="text-lg font-medium mb-1">Lorem ipsum</p><p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div><p class="text-lg font-medium mb-1">Lorem ipsum</p><p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+<div><p class="text-lg font-medium mb-1">Lorem ipsum</p><p class="text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p></div>
+</div>
+</div>
+</section>
+
+<div class="max-w-4xl mx-auto border-t border-gray-100"></div>
+
+<!-- How it works -->
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-12">
+<div class="md:col-span-1"><p class="text-xs uppercase tracking-widest text-gray-400">Lorem ipsum</p></div>
+<div class="md:col-span-2">
+<p class="text-2xl font-light leading-relaxed mb-8">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation.</p>
+<div class="space-y-4 text-sm text-gray-400">
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit ut labore.</p>
+<p>Lorem ipsum dolor sit amet</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="max-w-4xl mx-auto border-t border-gray-100"></div>
+
+<!-- Numbers -->
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div><p class="text-4xl font-light text-orange">35+</p><p class="text-xs text-gray-400 mt-1">Lorem ipsum dolor sit amet</p></div>
+<div><p class="text-4xl font-light">24/7</p><p class="text-xs text-gray-400 mt-1">Lorem ipsum dolor sit amet</p></div>
+<div><p class="text-4xl font-light">0</p><p class="text-xs text-gray-400 mt-1">Lorem ipsum dolor sit amet</p></div>
+<div><p class="text-4xl font-light">100%</p><p class="text-xs text-gray-400 mt-1">Lorem ipsum</p></div>
+</div>
+</section>
+
+<div class="max-w-4xl mx-auto border-t border-gray-100"></div>
+
+<!-- CTA -->
+<section class="py-32 px-6 text-center">
+<h2 class="text-3xl md:text-4xl font-light mb-6">Lorem ipsum</h2>
+<a class="inline-block border border-navy px-8 py-3 rounded-full hover:bg-navy hover:text-white transition">Lorem ipsum dolor sit amet</a>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-gray-100 py-8 px-6">
+<div class="max-w-4xl mx-auto flex flex-wrap justify-between text-xs text-gray-400">
+<p>Lorem ipsum dolor sit amet</p>
+<p>Lorem ipsum dolor sit amet</p>
+</div>
+</footer>
+</body>
+</html>
